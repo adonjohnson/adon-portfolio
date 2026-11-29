@@ -25,3 +25,6 @@ Website: https://adonjohnson.github.io/adon-portfolio/
 - Areas of interest are described as areas being explored, not expert-level skills.
 - Add group projects only after confirming their names, technologies, team contribution and current status.
 - Replace placeholder or outdated links only with your actual profile URLs.
+
+## Design theme
+Original arcade-action-inspired styling with olive green, khaki, orange accents and chunky panels, inspired by the energetic feel of classic 2D action games. No Mini Militia logos, characters, artwork or game assets are included.
